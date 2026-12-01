@@ -1,8 +1,7 @@
 # HR Employee Attrition Analysis
 
 [![Excel](https://img.shields.io/badge/Tool-Microsoft%20Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)](https://github.com/rashidjibrin12/HR-Employee-Attrition-Analysis)
-[![Dataset](https://img.shields.io/badge/Dataset-IBM%20HR%20Analytics-blue?style=for-the-badge)](https://github.com/rashidjibrin12/HR-Employee-Attrition-Analysis)
-[![Status](https://img.shields.io/badge/Status-Completed-success?style=for-the-badge)](https://github.com/rashidjibrin12/HR-Employee-Attrition-Analysis)
+[![Dataset](https://img.shields.io/badge/Dataset-HR%20Analytics-blue?style=for-the-badge)](https://github.com/rashidjibrin12/HR-Employee-Attrition-Analysis)
 
 An interactive Microsoft Excel analysis that explores employee attrition patterns and helps organizations understand the workforce factors associated with employee turnover.
 
@@ -54,6 +53,9 @@ The analysis uses a combination of:
 - KPI-style summaries
 - Interactive Excel slicers
 
+<img width="2266" height="924" alt="{A4675626-680A-4820-B863-BE4FF9B1F9B2}" src="https://github.com/user-attachments/assets/15389f01-d7dc-4411-83c7-d0be6688dd53" />
+
+
 ## Dataset Description
 
 The project uses an HR employee attrition dataset containing demographic, professional, compensation, and workplace information.
@@ -68,10 +70,6 @@ The project uses an HR employee attrition dataset containing demographic, profes
 - Employee Attrition Status
 
 The source file is included in this repository:
-
-```text
-Employee Attrition Analysis.xlsx
-```
 
 ---
 
@@ -111,26 +109,26 @@ The workbook highlights several areas that can influence employee attrition:
 
 Based on the analysis, organizations could consider the following actions:
 
-### 1. Assess compensation competitiveness for lower-income employee groups, where attrition appears most concentrated.
+- Assess compensation competitiveness for lower-income employee groups, where attrition appears most concentrated.
 
-### 2. Prioritize retention initiatives for employees aged 26–35, the group with the highest turnover.
+- Prioritize retention initiatives for employees aged 26–35, the group with the highest turnover.
 
-### 3. Improve Manager and Employee Engagement
+- Improve Manager and Employee Engagement
 
-### 4. Reassess Work Patterns
+- Reassess Work Patterns
 
-### 5. Evaluate retention strategies within the Research & Development department.
+- Evaluate retention strategies within the Research & Development department.
 
 
 ---
 
 ## Tools Used
 
-| Microsoft Excel | Data preparation and analysis |
-| Pivot Tables | Summarizing employee data |
-| Excel Charts | Visualizing attrition patterns |
-| Slicers | Creating interactive filtering |
-| Conditional Formatting | Highlighting important trends |
+- Microsoft Excel for data preparation and analysis
+- Pivot Tables for summarizing employee data
+- Excel Charts for visualizing attrition patterns
+- Slicers for creating interactive filtering
+- Conditional Formatting for highlighting important trends
 
 ---
 
@@ -169,18 +167,6 @@ HR data is most valuable when it informs decisions. This project demonstrates ho
 - Monitor workforce trends
 - Improve employee engagement strategies
 - Reduce unnecessary recruitment and replacement costs
-
----
-
-## Future Improvements
-
-- Add predictive attrition modeling
-- Include automated HR KPI summaries
-- Build a dashboard in Power BI or Tableau
-- Add employee survey analysis
-- Include confidence intervals and statistical significance testing
-- Segment results by location and employment length
-- Estimate the financial cost of employee turnover
 
 ---
 
