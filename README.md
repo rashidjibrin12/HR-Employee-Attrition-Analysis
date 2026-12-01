@@ -53,6 +53,7 @@ The analysis uses a combination of:
 - KPI-style summaries
 - Interactive Excel slicers
 
+
 <img width="2266" height="924" alt="{A4675626-680A-4820-B863-BE4FF9B1F9B2}" src="https://github.com/user-attachments/assets/15389f01-d7dc-4411-83c7-d0be6688dd53" />
 
 
