@@ -28,8 +28,6 @@ The primary goal is to help HR professionals identify employee retention risks a
 
 ## Dashboard Preview
 
-> Download or open the workbook to view the complete interactive dashboard.
-
 The workbook presents employee attrition analysis across factors such as:
 
 - Employee age
@@ -56,34 +54,18 @@ The analysis uses a combination of:
 - KPI-style summaries
 - Interactive Excel slicers
 
-```text
-┌─────────────────────────────────────────────────────┐
-│                 EMPLOYEE OVERVIEW                   │
-├──────────────┬──────────────┬───────────────────────┤
-│  Employees   │  Attrition   │  Attrition Rate       │
-├──────────────┼──────────────┼───────────────────────┤
-│ Department   │  Age Group   │  Job Role             │
-├──────────────┴──────────────┴───────────────────────┤
-│                Key Workforce Trends                 │
-└─────────────────────────────────────────────────────┘
-```
-
----
-
 ## Dataset Description
 
 The project uses an HR employee attrition dataset containing demographic, professional, compensation, and workplace information.
 
-| Category | Example Fields |
-|---|---|
-| Demographics | Age, Gender, Marital Status |
-| Employment | Department, Job Role, Job Level |
-| Compensation | Monthly Income, Daily Rate, Hourly Rate |
-| Experience | Total Working Years, Years at Company |
-| Career Progression | Years in Current Role, Years Since Last Promotion |
-| Work Patterns | Overtime, Business Travel |
-| Satisfaction | Job Satisfaction, Environment Satisfaction |
-| Attrition | Employee Attrition Status |
+- Demographics such as Age, Gender, Marital Status
+- Employment (Department, Job Role, Job Level)
+- Compensation (Monthly Income, Daily Rate, Hourly Rate)
+- Experience (Total Working Years, Years at Company)
+- Career Progression (Years in Current Role, Years Since Last Promotion)
+- Work Patterns (Overtime, Business Travel)
+- Satisfaction (Job Satisfaction, Environment Satisfaction)
+- Employee Attrition Status
 
 The source file is included in this repository:
 
@@ -123,54 +105,27 @@ The workbook highlights several areas that can influence employee attrition:
 - Limited career progression may contribute to employee disengagement.
 - Frequent business travel may affect work-life balance and retention.
 
-> Insights should be interpreted by reviewing the complete charts and pivot tables because employee outcomes are usually influenced by several factors rather than one single variable.
-
 ---
 
 ## Recommendations
 
 Based on the analysis, organizations could consider the following actions:
 
-### 1. Review Compensation and Career Progression
+### 1. Assess compensation competitiveness for lower-income employee groups, where attrition appears most concentrated.
 
-- Conduct regular compensation benchmarking.
-- Improve salary transparency.
-- Establish clear promotion criteria.
-- Create visible career-development opportunities.
-
-### 2. Monitor Employees at Attrition Risk
-
-- Track overtime, tenure, satisfaction, and compensation together.
-- Introduce early retention alerts.
-- Review employee concerns before turnover decisions are made.
+### 2. Prioritize retention initiatives for employees aged 26–35, the group with the highest turnover.
 
 ### 3. Improve Manager and Employee Engagement
 
-- Strengthen regular one-to-one conversations.
-- Introduce structured stay interviews.
-- Encourage feedback and workplace recognition.
-- Support employees with lower satisfaction scores.
-
 ### 4. Reassess Work Patterns
 
-- Monitor excessive overtime.
-- Review travel requirements.
-- Improve workload distribution.
-- Encourage healthy work-life balance.
+### 5. Evaluate retention strategies within the Research & Development department.
 
-### 5. Build Retention Strategies by Employee Segment
-
-- Develop targeted interventions for high-risk departments.
-- Compare employee outcomes across job roles.
-- Create tenure-based onboarding and development plans.
-- Measure the effectiveness of retention initiatives.
 
 ---
 
 ## Tools Used
 
-| Tool | Purpose |
-|---|---|
 | Microsoft Excel | Data preparation and analysis |
 | Pivot Tables | Summarizing employee data |
 | Excel Charts | Visualizing attrition patterns |
